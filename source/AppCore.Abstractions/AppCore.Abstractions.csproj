@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="../Shared/LogMessageBuffer.cs" Link="Logging/Handlers/LogMessageBuffer.cs" />
+  </ItemGroup>
+
+  <Target Name="PublishUnityPlugin" DependsOnTargets="Build">
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(MSBuildProjectDirectory)/../../app.core/Runtime/Plugins" />
+  </Target>
+</Project>

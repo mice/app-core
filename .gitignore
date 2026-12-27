@@ -1,0 +1,8 @@
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+/source/**/bin/
+/source/**/obj/
+/source/**/TestResults/

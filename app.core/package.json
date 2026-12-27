@@ -1,0 +1,11 @@
+{
+    "name": "com.app.core",
+    "displayName": "AppCore",
+    "version": "1.0.0",
+    "unity": "2022.3",
+    "keywords": ["AppCore"],
+    "description": ".",
+    "dependencies": {
+       "com.unity.burst": "1.8.11"
+    }
+}
